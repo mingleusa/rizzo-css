@@ -1,0 +1,18 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+deleted file mode 100644
+index 9fb9ce015eb7ef36f714b0cbfead3f8e0363d87e..0000000000000000000000000000000000000000
+diff --git a/index.js b/index.js
+index aecb72d02adcc32a77824b4f61428e2a5234124f..e1c93fe4f9c5e929aa2399bb507c37b6b71566e4 100644
+--- a/index.js
++++ b/index.js
+@@ -2,7 +2,9 @@
+ 
+ const path = require('path');
+ const { promisify } = require('util');
+-const glob = promisify(require('glob'));
++// glob 14 returns a promise and has sync() (rizzo-css patch; glob 7 had a callback API)
++const globModule = require('glob');
++const glob = Object.assign((pattern, options) => globModule.glob(pattern, options), { sync: globModule.sync });
+ const minimatch = require('minimatch');
+ const { defaults } = require('@istanbuljs/schema');
+ const isOutsideDir = require('./is-outside-dir');

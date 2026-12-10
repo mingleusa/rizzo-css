@@ -1,0 +1,17 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+deleted file mode 100644
+index 71f88bf214c1f72e383e69454efe16af15d2bd95..0000000000000000000000000000000000000000
+diff --git a/index.js b/index.js
+index 3164b1d0b40f7873aadb91798471a35f0d422405..d21199260d9f283b7e677d7fa329096101fcc62d 100755
+--- a/index.js
++++ b/index.js
+@@ -7,7 +7,8 @@ const findCacheDir = require('find-cache-dir')
+ const fs = require('./lib/fs-promises')
+ const os = require('os')
+ const { debuglog, promisify } = require('util')
+-const glob = promisify(require('glob'))
++// glob 14 returns a promise (rizzo-css patch; glob 7 had a callback API)
++const { glob } = require('glob')
+ const Hash = require('./lib/hash')
+ const libCoverage = require('istanbul-lib-coverage')
+ const libHook = require('istanbul-lib-hook')

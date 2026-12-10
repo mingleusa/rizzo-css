@@ -26,12 +26,18 @@ overrides:
   # js-yaml@3 only uses argparse in its CLI bin; argparse@1 pulls in sprintf-js (GHSA-hp3w-g68c-fv3c, unpatched).
   'argparse@^1.0.7': ^2.0.1
   # Dependabot alerts (2026-12): cross-spawn command injection on Windows (execa 5 under Jest), css-what selector
-  # parsing (css-select 6 under svgo), minimatch and glob DoS. css-what 8 keeps the API css-select 6 uses; glob 7
-  # (nyc under @storybook/test-runner) stays, since glob 14 dropped its callback API. minimatch and glob are pinned
+  # parsing (css-select 6 under svgo), minimatch and glob DoS. css-what 8 keeps the API css-select 6 uses. glob 7
+  # (nyc, test-exclude and rimraf 3 under @storybook/test-runner) is lifted to 14 too; patches/ adapts their glob
+  # calls from callbacks to glob 14's promises (see patchedDependencies). minimatch and glob are pinned
   # to the newest release that was a week old at the time; raise them when Dependabot reports a newer fix.
   'cross-spawn@<7.1.1': '>=7.1.1 <8.0.0'
   'css-what@<8.1.0': '>=8.1.0'
   'minimatch@>=7.0.0 <11.0.8': 11.0.10
-  'glob@>=9.0.0 <14.0.6': 14.0.7
+  'glob@<14.0.6': 14.0.7
   # ws: memory exhaustion via unbounded automatic pong responses (GHSA-37g9-w4hg-h9qr), fixed in 8.23.0.
   'ws@>=8.0.0 <8.23.0': 8.23.1
+
+patchedDependencies:
+  nyc@15.1.0: patches/nyc@15.1.0.patch
+  rimraf@3.0.2: patches/rimraf@3.0.2.patch
+  test-exclude@6.0.0: patches/test-exclude@6.0.0.patch
