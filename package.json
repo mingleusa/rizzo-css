@@ -50,7 +50,7 @@
     "readme:tech": "node scripts/update-readme-tech.mjs"
   },
   "devDependencies": {
-    "@astrojs/svelte": "^9.0.1",
+    "@astrojs/svelte": "^9.1.6",
     "@axe-core/playwright": "^4.13.0",
     "@playwright/test": "^1.64.1",
     "@storybook/addon-a11y": "^10.6.2",
@@ -60,12 +60,12 @@
     "@storybook/react-vite": "^10.6.2",
     "@storybook/test-runner": "^0.26.0",
     "@sveltejs/adapter-auto": "^8.0.0",
-    "@sveltejs/kit": "^3.1.0",
+    "@sveltejs/kit": "^3.4.1",
     "@sveltejs/vite-plugin-svelte": "^7.3.1",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "algoliasearch": "^5.60.0",
-    "astro": "^7.3.8",
+    "astro": "^7.4.14",
     "autoprefixer": "^10.6.1",
     "concurrently": "^10.0.6",
     "cssnano": "^9.8.0",
