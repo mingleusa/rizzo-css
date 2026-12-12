@@ -59,7 +59,7 @@
     "@storybook/addon-onboarding": "^10.6.2",
     "@storybook/react-vite": "^10.6.2",
     "@storybook/test-runner": "^0.26.1",
-    "@sveltejs/adapter-auto": "^8.0.0",
+    "@sveltejs/adapter-auto": "^10.0.0",
     "@sveltejs/kit": "^3.5.2",
     "@sveltejs/vite-plugin-svelte": "^7.3.3",
     "@types/react": "^19.3.3",
