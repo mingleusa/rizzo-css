@@ -143,7 +143,7 @@ const devicons = [
 								<h4 class="icon-card__name">{icon.name}</h4>
 								<p class="icon-card__hint">Click to copy SVG</p>
 							</div>
-							<span class="sr-only" data-icon-svg-text={icon.svg}>{icon.svg}</span>
+							<span class="sr-only" aria-hidden="true" data-icon-svg-text={icon.svg}>{icon.svg}</span>
 						</Card>
 					</span>
 				);
@@ -167,7 +167,7 @@ const devicons = [
 								<h4 class="icon-card__name">{icon.name}</h4>
 								<p class="icon-card__hint">Click to copy SVG</p>
 							</div>
-							<span class="sr-only" data-icon-svg-text={icon.svg}>{icon.svg}</span>
+							<span class="sr-only" aria-hidden="true" data-icon-svg-text={icon.svg}>{icon.svg}</span>
 						</Card>
 					</span>
 				);
@@ -218,7 +218,6 @@ import Css3 from '../../../components/icons/devicons/Css3.astro';
 				card.setAttribute('data-copy-initialized', 'true');
 				
 				const host = card.closest('.tooltip-host');
-				const iconName = (host && host.getAttribute('data-icon-name')) || card.getAttribute('data-icon-name');
 				const svgElement = card.querySelector('[data-icon-svg-text]');
 				
 				if (!svgElement) return;
@@ -285,7 +284,6 @@ import Css3 from '../../../components/icons/devicons/Css3.astro';
 				// Keyboard support
 				card.setAttribute('tabindex', '0');
 				card.setAttribute('role', 'button');
-				card.setAttribute('aria-label', `Copy ${iconName} SVG code`);
 				
 				card.addEventListener('keydown', (e) => {
 					if (e && 'key' in e) {

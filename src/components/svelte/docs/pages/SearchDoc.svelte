@@ -14,7 +14,6 @@
     <button
       type="button"
       class="search__trigger"
-      aria-label="Open search"
       aria-expanded=` +
     o +
     `

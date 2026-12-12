@@ -107,7 +107,7 @@ test.describe('ARIA and roles (font switcher)', () => {
   });
 
   test('font switcher has accessible trigger and menuitemradio options', async ({ page }) => {
-    const trigger = page.getByRole('button', { name: 'Select font pair' }).first();
+    const trigger = page.getByRole('button', { name: /^Font pair:/ }).first();
     await expect(trigger).toBeVisible();
     await expect(trigger).toHaveAttribute('aria-haspopup', 'true');
     await trigger.click();

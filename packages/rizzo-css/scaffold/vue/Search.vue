@@ -94,7 +94,6 @@ function onOverlayClick(e: MouseEvent) {
         ref="triggerEl"
         type="button"
         class="search__trigger"
-        aria-label="Open search"
         data-search-trigger
         :aria-expanded="open"
         :aria-controls="`${id}-panel`"

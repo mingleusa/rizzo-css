@@ -792,6 +792,8 @@ function textColorForStep(step: number): string {
 							copyBtn.setAttribute('data-copy-value', value);
 							const textSpan = copyBtn.querySelector('.copy-to-clipboard__text');
 							if (textSpan) textSpan.textContent = value;
+							copyBtn.setAttribute('aria-label', 'Copy ' + value + ' to clipboard');
+							copyBtn.setAttribute('data-copy-aria-label', 'Copy ' + value + ' to clipboard');
 							try { copyBtn.dispatchEvent(new CustomEvent('value-updated', { bubbles: false, detail: { value, format: formatLabel } })); } catch (_) {}
 						}
 					} catch (_) {}

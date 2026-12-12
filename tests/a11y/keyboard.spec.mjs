@@ -119,7 +119,7 @@ test.describe('Keyboard accessibility (font switcher)', () => {
   test('font switcher: Escape closes menu and focus returns to trigger', async ({ page }) => {
     const main = page.getByRole('main');
     const fontSwitcher = main.locator('[data-font-switcher]').first();
-    const trigger = fontSwitcher.getByRole('button', { name: 'Select font pair' });
+    const trigger = fontSwitcher.getByRole('button', { name: /^Font pair:/ });
     const menu = fontSwitcher.locator('[role="menu"]');
     await trigger.click();
     await page.waitForTimeout(200);

@@ -10,7 +10,7 @@ const copyIconSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="
 const checkIconSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg>';
 
 const copyableHtml = `<span class="tooltip-host" data-tooltip="Copy to clipboard">
-  <button type="button" class="copy-to-clipboard" data-copy-value="pnpm add rizzo-css" aria-label="Copy to clipboard">
+  <button type="button" class="copy-to-clipboard" data-copy-value="pnpm add rizzo-css" aria-label="Copy pnpm add rizzo-css to clipboard">
     <span class="copy-to-clipboard__text">pnpm add rizzo-css</span>
     <span class="copy-to-clipboard__icon copy-to-clipboard__icon--copy" aria-hidden="true">${copyIconSvg}</span>
     <span class="copy-to-clipboard__icon copy-to-clipboard__icon--check copy-to-clipboard__icon--hidden" aria-hidden="true">${checkIconSvg}</span>
@@ -55,7 +55,7 @@ const copyableJs = `document.querySelectorAll('.copy-to-clipboard').forEach(func
       <div class="example-title">Live example</div>
       <div class="example-demo">
         <span class="tooltip-host" data-tooltip="Copy to clipboard">
-          <button type="button" class="copy-to-clipboard" data-copy-value="pnpm add rizzo-css" aria-label="Copy to clipboard">
+          <button type="button" class="copy-to-clipboard" data-copy-value="pnpm add rizzo-css" aria-label="Copy pnpm add rizzo-css to clipboard">
             <span class="copy-to-clipboard__text">pnpm add rizzo-css</span>
             <span class="copy-to-clipboard__icon copy-to-clipboard__icon--copy" aria-hidden="true">
               <Copy width={16} height={16} />

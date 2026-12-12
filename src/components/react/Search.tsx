@@ -22,7 +22,6 @@ export function Search({
       <button
         type="button"
         className="search__trigger"
-        aria-label="Open search"
         aria-expanded={open}
         aria-controls={`${id}-overlay`}
         onClick={() => setOpen(true)}

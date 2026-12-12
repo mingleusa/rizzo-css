@@ -116,7 +116,6 @@
     aria-expanded={open}
     aria-haspopup="true"
     aria-controls={menuId}
-    aria-label="Select font pair"
     id={triggerId}
     bind:this={triggerEl}
     onclick={() => {
@@ -129,6 +128,7 @@
     }}
     onkeydown={handleKeydown}
   >
+    <span class="sr-only">Font pair: </span>
     <span class="font-switcher__label" data-font-pair-label>{label}</span>
     <ChevronDown class="font-switcher__icon" width={16} height={16} />
   </button>
