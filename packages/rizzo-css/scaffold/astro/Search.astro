@@ -7,7 +7,7 @@ const { id = 'search-main' } = Astro.props;
 ---
 <div class="search" data-search>
   <div class="search__trigger-wrapper">
-    <button type="button" class="search__trigger" aria-label="Open search" aria-expanded="false" aria-controls="{id}-panel" data-search-trigger>
+    <button type="button" class="search__trigger" aria-expanded="false" aria-controls="{id}-panel" data-search-trigger>
       <SearchIcon width={20} height={20} class="search__icon" />
       <span class="search__trigger-text">Search</span>
       <kbd class="search__kbd" aria-hidden="true">

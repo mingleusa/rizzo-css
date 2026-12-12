@@ -155,7 +155,7 @@ const copyableHtml = `<!-- Tabler-style: stroke="currentColor" + .icon class (Ri
                 <h4 class="icon-card__name">{icon.name}</h4>
                 <p class="icon-card__hint">Click to copy SVG</p>
               </div>
-              <span class="sr-only" data-icon-svg-text={icon.svg}>{icon.svg}</span>
+              <span class="sr-only" aria-hidden="true" data-icon-svg-text={icon.svg}>{icon.svg}</span>
             </Card>
           </span>
         );
@@ -177,7 +177,7 @@ const copyableHtml = `<!-- Tabler-style: stroke="currentColor" + .icon class (Ri
                 <h4 class="icon-card__name">{icon.name}</h4>
                 <p class="icon-card__hint">Click to copy SVG</p>
               </div>
-              <span class="sr-only" data-icon-svg-text={icon.svg}>{icon.svg}</span>
+              <span class="sr-only" aria-hidden="true" data-icon-svg-text={icon.svg}>{icon.svg}</span>
             </Card>
           </span>
         );
@@ -201,7 +201,6 @@ const copyableHtml = `<!-- Tabler-style: stroke="currentColor" + .icon class (Ri
 				if (card.hasAttribute('data-copy-initialized')) return;
 				card.setAttribute('data-copy-initialized', 'true');
 				const host = card.closest('.tooltip-host');
-				const iconName = (host && host.getAttribute('data-icon-name')) || card.getAttribute('data-icon-name') || 'Icon';
 				const svgEl = card.querySelector('[data-icon-svg-text]');
 				if (!svgEl) return;
 				const svgText = svgEl.textContent || svgEl.innerText || '';
@@ -213,11 +212,9 @@ const copyableHtml = `<!-- Tabler-style: stroke="currentColor" + .icon class (Ri
 						const hint = card.querySelector('.icon-card__hint');
 						if (hint) { hint.textContent = 'Copied!'; hint.classList.add('icon-card__hint--copied'); }
 						if (host) host.setAttribute('data-tooltip', 'Copied!');
-						card.setAttribute('aria-label', 'Copied!');
 						setTimeout(() => {
 							if (hint) { hint.textContent = 'Click to copy SVG'; hint.classList.remove('icon-card__hint--copied'); }
 							if (host) host.setAttribute('data-tooltip', defaultTooltip);
-							card.setAttribute('aria-label', 'Copy ' + iconName + ' SVG code');
 						}, 2000);
 					} catch (_) {
 						const ta = document.createElement('textarea');
@@ -232,11 +229,9 @@ const copyableHtml = `<!-- Tabler-style: stroke="currentColor" + .icon class (Ri
 							const hint = card.querySelector('.icon-card__hint');
 							if (hint) { hint.textContent = 'Copied!'; hint.classList.add('icon-card__hint--copied'); }
 							if (host) host.setAttribute('data-tooltip', 'Copied!');
-							card.setAttribute('aria-label', 'Copied!');
 							setTimeout(() => {
 								if (hint) { hint.textContent = 'Click to copy SVG'; hint.classList.remove('icon-card__hint--copied'); }
 								if (host) host.setAttribute('data-tooltip', defaultTooltip);
-								card.setAttribute('aria-label', 'Copy ' + iconName + ' SVG code');
 							}, 2000);
 						} catch (__) {}
 						document.body.removeChild(ta);
@@ -244,7 +239,6 @@ const copyableHtml = `<!-- Tabler-style: stroke="currentColor" + .icon class (Ri
 				};
 				card.setAttribute('tabindex', '0');
 				card.setAttribute('role', 'button');
-				card.setAttribute('aria-label', 'Copy ' + iconName + ' SVG code');
 				card.addEventListener('click', copyToClipboard);
 				card.addEventListener('keydown', (e) => {
 					if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); copyToClipboard(); }

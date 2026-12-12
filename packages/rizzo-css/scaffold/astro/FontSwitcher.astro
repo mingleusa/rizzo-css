@@ -19,9 +19,9 @@ const menuId = idPrefix ? `font-pair-menu-${idPrefix}` : 'font-pair-menu';
     aria-expanded="false"
     aria-haspopup="true"
     aria-controls={menuId}
-    aria-label="Select font pair"
     id={triggerId}
   >
+    <span class="sr-only">Font pair: </span>
     <span class="font-switcher__label" data-font-pair-label>
       {FONT_PAIRS.find((p) => p.value === FONT_PAIR_DEFAULT)?.label ?? FONT_PAIRS[0]?.label ?? 'Font'}
     </span>

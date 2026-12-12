@@ -7,8 +7,8 @@ import { FONT_PAIRS, FONT_PAIR_DEFAULT } from '../../../../config/fonts';
 
 const defaultLabel = FONT_PAIRS.find((p) => p.value === FONT_PAIR_DEFAULT)?.label ?? FONT_PAIRS[0]?.label ?? 'Font';
 const copyableHtml = `<div class="font-switcher" data-font-switcher>
-  <button type="button" class="font-switcher__trigger" aria-expanded="false" aria-haspopup="true" aria-controls="font-pair-menu" aria-label="Select font pair" id="font-pair-trigger">
-    <span class="font-switcher__label" data-font-pair-label>${defaultLabel}</span>
+  <button type="button" class="font-switcher__trigger" aria-expanded="false" aria-haspopup="true" aria-controls="font-pair-menu" id="font-pair-trigger">
+    <span class="sr-only">Font pair: </span><span class="font-switcher__label" data-font-pair-label>${defaultLabel}</span>
     <svg class="font-switcher__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
   </button>
   <div class="font-switcher__menu" id="font-pair-menu" role="menu" aria-labelledby="font-pair-trigger" aria-label="Font pair selection" aria-orientation="vertical" aria-hidden="true" tabindex="-1">

@@ -120,11 +120,11 @@ onBeforeUnmount(() => {
       :aria-expanded="open"
       aria-haspopup="true"
       :aria-controls="menuId"
-      aria-label="Select font pair"
       :id="triggerId"
       @click="open ? closeMenu() : openMenu()"
       @keydown="onTriggerKeydown"
     >
+      <span class="sr-only">Font pair: </span>
       <span class="font-switcher__label" data-font-pair-label>{{ label }}</span>
       <ChevronDown class="font-switcher__icon" :width="16" :height="16" />
     </button>

@@ -171,7 +171,6 @@ import Vue from '../../icons/devicons/Vue.svelte';
           <button
             type="button"
             class="icon-card__button"
-            aria-label={copiedId === icon.name ? 'Copied!' : `Copy ${icon.name} SVG code`}
             onclick={() => copySvg(icon.svg, icon.name)}
             onkeydown={(e) => handleKeydown(e, icon.svg, icon.name)}
           >
@@ -185,7 +184,7 @@ import Vue from '../../icons/devicons/Vue.svelte';
               </p>
             </div>
           </button>
-          <span class="sr-only" data-icon-svg-text={icon.svg}>{icon.svg}</span>
+          <span class="sr-only" aria-hidden="true" data-icon-svg-text={icon.svg}>{icon.svg}</span>
         </Card>
       </span>
     {/each}
@@ -202,7 +201,6 @@ import Vue from '../../icons/devicons/Vue.svelte';
           <button
             type="button"
             class="icon-card__button"
-            aria-label={copiedId === icon.name ? 'Copied!' : `Copy ${icon.name} SVG code`}
             onclick={() => copySvg(icon.svg, icon.name)}
             onkeydown={(e) => handleKeydown(e, icon.svg, icon.name)}
           >
@@ -216,7 +214,7 @@ import Vue from '../../icons/devicons/Vue.svelte';
               </p>
             </div>
           </button>
-          <span class="sr-only" data-icon-svg-text={icon.svg}>{icon.svg}</span>
+          <span class="sr-only" aria-hidden="true" data-icon-svg-text={icon.svg}>{icon.svg}</span>
         </Card>
       </span>
     {/each}

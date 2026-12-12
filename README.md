@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://astro.build"><img src="https://img.shields.io/badge/Astro-7.4-FF5D01?style=flat-square&logo=astro&logoColor=white" alt="Astro 7.4" /></a>
-  <a href="https://svelte.dev"><img src="https://img.shields.io/badge/Svelte-5.57-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte 5.57" /></a>
+  <a href="https://svelte.dev"><img src="https://img.shields.io/badge/Svelte-5.60-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte 5.60" /></a>
   <a href="https://react.dev"><img src="https://img.shields.io/badge/React-19.3-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19.3" /></a>
   <a href="https://vuejs.org"><img src="https://img.shields.io/badge/Vue-3.5-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3.5" /></a>
 </p>
@@ -34,8 +34,8 @@
 </p>
 
 <p align="center">
-  <a href="https://playwright.dev"><img src="https://img.shields.io/badge/Playwright-1.64-2D4552?style=flat-square&logo=playwright&logoColor=white" alt="Playwright 1.64" /></a>
-  <a href="https://github.com/dequelabs/axe-core"><img src="https://img.shields.io/badge/axe--core-4.13-007DC2?style=flat-square&logo=accessibility&logoColor=white" alt="axe-core 4.13" /></a>
+  <a href="https://playwright.dev"><img src="https://img.shields.io/badge/Playwright-1.65-2D4552?style=flat-square&logo=playwright&logoColor=white" alt="Playwright 1.65" /></a>
+  <a href="https://github.com/dequelabs/axe-core"><img src="https://img.shields.io/badge/axe--core-4.14-007DC2?style=flat-square&logo=accessibility&logoColor=white" alt="axe-core 4.14" /></a>
   <a href="https://storybook.js.org"><img src="https://img.shields.io/badge/Storybook-10-FF4785?style=flat-square&logo=storybook&logoColor=white" alt="Storybook 10" /></a>
 </p>
 
@@ -134,7 +134,7 @@ Versions below are generated from what is installed (`pnpm readme:tech`), so the
 | Area | Tool | Version | Role |
 |------|------|---------|------|
 | Frameworks | [Astro](https://astro.build) | `7.4` | Docs site and reference components; React/Vue/Svelte islands via official integrations |
-| Frameworks | [Svelte](https://svelte.dev) | `5.57` | Components and docs at `/docs/svelte`; SvelteKit scaffold |
+| Frameworks | [Svelte](https://svelte.dev) | `5.60` | Components and docs at `/docs/svelte`; SvelteKit scaffold |
 | Frameworks | [React](https://react.dev) | `19.3` | Components and docs at `/docs/react`; Vite scaffold |
 | Frameworks | [Vue](https://vuejs.org) | `3.5` | Components and docs at `/docs/vue`; Vite scaffold |
 | Build & tooling | [TypeScript](https://www.typescriptlang.org) | `6.0` | Type safety |
@@ -144,8 +144,8 @@ Versions below are generated from what is installed (`pnpm readme:tech`), so the
 | Build & tooling | [Husky](https://typicode.github.io/husky/) | `9` | Git hooks: pre-commit runs lint-staged; pre-push runs build + smoke tests |
 | Build & tooling | [Node.js](https://nodejs.org) | `22.22.3+` | Required to build this repo (Astro 7, cssnano 9); the published CLI supports Node 18+ |
 | Build & tooling | [pnpm](https://pnpm.io) | `12.18` | Package manager (`packageManager` field) |
-| Quality | [Playwright](https://playwright.dev) | `1.64` | Smoke, accessibility and visual regression tests |
-| Quality | [axe-core](https://github.com/dequelabs/axe-core) | `4.13` | Accessibility rules (via @axe-core/playwright) |
+| Quality | [Playwright](https://playwright.dev) | `1.65` | Smoke, accessibility and visual regression tests |
+| Quality | [axe-core](https://github.com/dequelabs/axe-core) | `4.14` | Accessibility rules (via @axe-core/playwright) |
 | Quality | [Storybook](https://storybook.js.org) | `10` | React component playground (optional) |
 | Services | [Algolia](https://www.algolia.com) | `5` | Docs-site search (optional) |
 <!-- tech-stack:end -->
