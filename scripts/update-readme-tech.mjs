@@ -55,7 +55,7 @@ const TECH = [
 const nodeReq = (pkg.engines?.node ?? '').replace(/^>=/, '');
 const pnpmVersion = (pkg.packageManager ?? '').split('@')[1] ?? '';
 const RUNTIME = [
-  { group: 'Build & tooling', name: 'Node.js', version: nodeReq ? `${nodeReq}+` : '', color: '5FA04E', logo: 'nodedotjs', url: 'https://nodejs.org', note: 'Required to build this repo (Astro 7, cssnano 9); the published CLI supports Node 18+' },
+  { group: 'Build & tooling', name: 'Node.js', version: nodeReq ? `${nodeReq}+` : '', color: '5FA04E', logo: 'nodedotjs', url: 'https://nodejs.org', note: 'Required to build this repo (Astro 7, cssnano 10); the published CLI supports Node 18+' },
   { group: 'Build & tooling', name: 'pnpm', version: pnpmVersion ? majorMinor(pnpmVersion) : '', color: 'F69220', logo: 'pnpm', url: 'https://pnpm.io', note: 'Package manager (`packageManager` field)' },
 ];
 

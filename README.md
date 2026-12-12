@@ -142,7 +142,7 @@ Versions below are generated from what is installed (`pnpm readme:tech`), so the
 | Build & tooling | [PostCSS](https://postcss.org) | `8.5` | CSS pipeline: postcss-import, Autoprefixer, cssnano |
 | Build & tooling | [Stylelint](https://stylelint.io) | `17` | CSS linting |
 | Build & tooling | [Husky](https://typicode.github.io/husky/) | `9` | Git hooks: pre-commit runs lint-staged; pre-push runs build + smoke tests |
-| Build & tooling | [Node.js](https://nodejs.org) | `22.22.3+` | Required to build this repo (Astro 7, cssnano 9); the published CLI supports Node 18+ |
+| Build & tooling | [Node.js](https://nodejs.org) | `22.22.3+` | Required to build this repo (Astro 7, cssnano 10); the published CLI supports Node 18+ |
 | Build & tooling | [pnpm](https://pnpm.io) | `12.18` | Package manager (`packageManager` field) |
 | Quality | [Playwright](https://playwright.dev) | `1.65` | Smoke, accessibility and visual regression tests |
 | Quality | [axe-core](https://github.com/dequelabs/axe-core) | `4.14` | Accessibility rules (via @axe-core/playwright) |
@@ -154,7 +154,7 @@ Also: [OKLCH](https://oklch.com) colors for themes ([culori](https://culorijs.or
 
 ## 💻 Development
 
-**Prerequisites:** Node.js 22.22.3+ (or 24.15+) and [pnpm](https://pnpm.io). Astro 7 and cssnano 9 need a recent Node; the published CLI itself runs on Node 18+.
+**Prerequisites:** Node.js 22.22.3+ (or 24.15+) and [pnpm](https://pnpm.io). Astro 7 and cssnano 10 need a recent Node; the published CLI itself runs on Node 18+.
 
 ```bash
 pnpm install
