@@ -140,14 +140,16 @@ const css = readFileSync(inputFile, 'utf8');
 postcss([
   postcssImport(),
   autoprefixer(),
+  // cssnano 10 runs its default preset on its own; plugins are switched off by name and set through options.
   cssnano({
-    preset: ['default', {
-      minifySelectors: false, // Preserves pseudo-element syntax (::before, ::after)
-      normalizeWhitespace: true, // Still minifies whitespace
-      discardComments: { removeAll: true }, // Remove comments in production
+    disable: [
+      'minifySelectors', // Preserves pseudo-element syntax (::before, ::after)
       // Keep quotes in url() so package font path rewrite produces valid CSS (normalizeUrl strips them and broke @font-face)
-      normalizeUrl: false,
-    }],
+      'normalizeUrl',
+    ],
+    options: {
+      discardComments: { removeAll: true }, // Remove comments in production
+    },
   }),
 ])
   .process(css, { from: inputFile, to: outputPublic })

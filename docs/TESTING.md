@@ -117,7 +117,7 @@ Storybook is for **React** components only (no Vue/Svelte/Astro Storybook in thi
 
 Notes:
 
-- **Node 24** runs every job. Astro 7 needs Node ≥ 22.12 and cssnano 9 needs ≥ 22.22.3 (or ≥ 24.15), so older runners cannot build the site.
+- **Node 24** runs every job. Astro 7 needs Node ≥ 22.12 and cssnano 10 needs ≥ 22.22.3 (or ≥ 24.15), so older runners cannot build the site.
 - **Audit gate:** the audit only ignores advisories listed in `pnpm-workspace.yaml` (`auditConfig.ignoreGhsas`), each with a comment saying why. Today that is the unpatched dev-only `braces` advisory. Any new advisory fails the job. See [UPGRADE.md](./UPGRADE.md#dependency-upgrade-roadmap).
 - **Manual run:** the workflow has a `workflow_dispatch` trigger with an `update_snapshots` input (see [Visual regression](#visual-regression-baselines)).
 
