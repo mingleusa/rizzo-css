@@ -20,7 +20,7 @@ overrides:
   devalue: '>=5.6.4'
   svgo: '>=4.0.1'
   flatted: '>=3.4.0'
-  axios: '>=1.16.0'
+  axios: '>=1.21.0'
   qs: '>=6.13.0'
   uuid: '>=11.1.1'
   # js-yaml@3 only uses argparse in its CLI bin; argparse@1 pulls in sprintf-js (GHSA-hp3w-g68c-fv3c, unpatched).
@@ -36,6 +36,15 @@ overrides:
   'glob@<14.0.6': 14.0.7
   # ws: memory exhaustion via unbounded automatic pong responses (GHSA-37g9-w4hg-h9qr), fixed in 8.23.0.
   'ws@>=8.0.0 <8.23.0': 8.23.1
+  # 2026-12-23: domutils advisories (CPU and stack exhaustion on nested documents) are fixed only in 4.1, and
+  # both parents are at their latest: svgo 4.1 asks for css-select ^6 (domutils 3) and diffable-html 4.1, under
+  # @storybook/test-runner's jest-serializer-html, asks for htmlparser2 ^3 (domutils 1). css-select 7 and
+  # htmlparser2 12 keep the calls those make (selectAll/selectOne/is with an adapter; the Parser callback API).
+  # Checked by an identical dist/ from pnpm build and pnpm test:storybook. Drop when the parents move.
+  'css-select@6': ^7.0.0
+  'htmlparser2@<4': ^12.0.0
+  'domutils@<4.1.0': '>=4.1.2'
+  'postcss-selector-parser@>=7.0.0 <7.1.8': '>=7.1.8'
 
 patchedDependencies:
   nyc@15.1.0: patches/nyc@15.1.0.patch

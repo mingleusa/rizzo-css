@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://astro.build"><img src="https://img.shields.io/badge/Astro-7.5-FF5D01?style=flat-square&logo=astro&logoColor=white" alt="Astro 7.5" /></a>
-  <a href="https://svelte.dev"><img src="https://img.shields.io/badge/Svelte-5.60-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte 5.60" /></a>
+  <a href="https://svelte.dev"><img src="https://img.shields.io/badge/Svelte-5.61-FF3E00?style=flat-square&logo=svelte&logoColor=white" alt="Svelte 5.61" /></a>
   <a href="https://react.dev"><img src="https://img.shields.io/badge/React-19.3-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19.3" /></a>
   <a href="https://vuejs.org"><img src="https://img.shields.io/badge/Vue-3.5-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue 3.5" /></a>
 </p>
@@ -134,7 +134,7 @@ Versions below are generated from what is installed (`pnpm readme:tech`), so the
 | Area | Tool | Version | Role |
 |------|------|---------|------|
 | Frameworks | [Astro](https://astro.build) | `7.5` | Docs site and reference components; React/Vue/Svelte islands via official integrations |
-| Frameworks | [Svelte](https://svelte.dev) | `5.60` | Components and docs at `/docs/svelte`; SvelteKit scaffold |
+| Frameworks | [Svelte](https://svelte.dev) | `5.61` | Components and docs at `/docs/svelte`; SvelteKit scaffold |
 | Frameworks | [React](https://react.dev) | `19.3` | Components and docs at `/docs/react`; Vite scaffold |
 | Frameworks | [Vue](https://vuejs.org) | `3.5` | Components and docs at `/docs/vue`; Vite scaffold |
 | Build & tooling | [TypeScript](https://www.typescriptlang.org) | `6.0` | Type safety |
