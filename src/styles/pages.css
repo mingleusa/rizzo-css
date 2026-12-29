@@ -39,9 +39,10 @@
   border-color: oklch(from var(--accent-fg) l c h / 20%);
 }
 
+/* Partly the text color: the accent alone is under 4.5:1 on its own tint in the default light theme */
 .home__announcement-label {
   font-weight: var(--font-weight-semibold);
-  color: var(--accent-fg);
+  color: color-mix(in oklch, var(--accent-fg) 75%, var(--text));
 }
 
 .home__announcement-text {
@@ -434,7 +435,7 @@
   font-weight: var(--font-weight-bold);
   text-transform: uppercase;
   letter-spacing: var(--letter-spacing-wider);
-  color: var(--accent-fg);
+  color: color-mix(in oklch, var(--accent-fg) 75%, var(--text));
   background-color: oklch(from var(--accent) l c h / 14%);
   padding: var(--spacing-1) var(--spacing-2);
   border-radius: var(--radius-md);
