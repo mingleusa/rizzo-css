@@ -27,15 +27,19 @@ overrides:
   'argparse@^1.0.7': ^2.0.1
   # Dependabot alerts (2026-12): cross-spawn command injection on Windows (execa 5 under Jest), css-what selector
   # parsing (css-select 6 under svgo), minimatch and glob DoS. css-what 8 keeps the API css-select 6 uses. glob 7
-  # (nyc, test-exclude and rimraf 3 under @storybook/test-runner) is lifted to 14 too; patches/ adapts their glob
-  # calls from callbacks to glob 14's promises (see patchedDependencies). minimatch and glob are pinned
-  # to the newest release that was a week old at the time; raise them when Dependabot reports a newer fix.
+  # (nyc, test-exclude and rimraf 3 under @storybook/test-runner) is lifted to 15 too; patches/ adapts their glob
+  # calls from callbacks to glob's promises (see patchedDependencies). minimatch and glob are pinned
+  # to one release; raise them when Dependabot reports a newer fix (last raised 2026-12-31).
   'cross-spawn@<7.1.1': '>=7.1.1 <8.0.0'
   'css-what@<8.1.0': '>=8.1.0'
-  'minimatch@>=7.0.0 <11.0.8': 11.0.10
-  'glob@<14.0.6': 14.0.7
-  # ws: memory exhaustion via unbounded automatic pong responses (GHSA-37g9-w4hg-h9qr), fixed in 8.23.0.
-  'ws@>=8.0.0 <8.23.0': 8.23.1
+  'minimatch@>=7.0.0 <11.0.30': 11.0.30
+  'glob@<15.0.14': 15.0.14
+  '@isaacs/nonrecursive-glob-match@<1.1.11': '>=1.1.11 <2.0.0'
+  # ws: memory exhaustion (GHSA-37g9-w4hg-h9qr) and four more DoS advisories, the last fixed in 8.23.4.
+  'ws@>=8.0.0 <8.23.4': 8.23.4
+  # js-yaml: uncontrolled resource consumption, fixed in both lines (stylelint uses 4, nyc under Jest uses 3).
+  'js-yaml@>=3.0.0 <3.15.3': '>=3.15.3 <4.0.0'
+  'js-yaml@>=4.0.0 <4.3.3': '>=4.3.3 <5.0.0'
   # 2026-12-23: domutils advisories (CPU and stack exhaustion on nested documents) are fixed only in 4.1, and
   # both parents are at their latest: svgo 4.1 asks for css-select ^6 (domutils 3) and diffable-html 4.1, under
   # @storybook/test-runner's jest-serializer-html, asks for htmlparser2 ^3 (domutils 1). css-select 7 and
